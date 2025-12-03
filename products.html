@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>filmon elecronics — Products</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="logo" href="index.html">filmon elecronics</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a id="cart-btn-2" class="cart-btn" href="cart.html">Cart (<span id="cart-count-2">0</span>)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <!-- Static search and categories (decorative without JS) -->
+      <input id="search" type="search" placeholder="Search products...">
+      <div class="categories">
+        <button data-cat="All" class="cat active">All</button>
+        <button data-cat="Phones" class="cat">Phones</button>
+        <button data-cat="Laptops" class="cat">Laptops</button>
+        <button data-cat="Accessories" class="cat">Accessories</button>
+      </div>
+    </section>
+
+    <section>
+      <div id="products-grid" class="grid">
+        <!-- Static product cards (images come from assets/images/) -->
+        <article class="card">
+          <img src="assets/images/Samsung20S2520Photograph20Chokkattu.webp" alt="Samsung S20">
+          <h3>Samsung S20</h3>
+          <p class="muted">Phones</p>
+          <p class="price">$449</p>
+          <div class="actions">
+            <a class="btn" href="#modal-1">Details</a>
+            <a class="btn primary" href="cart.html">Add to Cart</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="assets/images/images.jpeg" alt="Portable Speaker">
+          <h3>Portable Speaker</h3>
+          <p class="muted">Accessories</p>
+          <p class="price">$129</p>
+          <div class="actions">
+            <a class="btn" href="#modal-2">Details</a>
+            <a class="btn primary" href="cart.html">Add to Cart</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="assets/images/m4-macbook-air-15-11.webp" alt="MacBook Air (M4)">
+          <h3>MacBook Air (M4)</h3>
+          <p class="muted">Laptops</p>
+          <p class="price">$1199</p>
+          <div class="actions">
+            <a class="btn" href="#modal-3">Details</a>
+            <a class="btn primary" href="cart.html">Add to Cart</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="assets/images/81pieXC63IL._AC_SL1500_.jpg" alt="Gaming Laptop Pro">
+          <h3>Gaming Laptop Pro</h3>
+          <p class="muted">Laptops</p>
+          <p class="price">$1299</p>
+          <div class="actions">
+            <a class="btn" href="#modal-4">Details</a>
+            <a class="btn primary" href="cart.html">Add to Cart</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="assets/images/b2b-zone-wireless-2-es-business-headset-graphite-teams-version-with-receiver-image-1.webp" alt="Wireless Headset">
+          <h3>Wireless Headset</h3>
+          <p class="muted">Accessories</p>
+          <p class="price">$79</p>
+          <div class="actions">
+            <a class="btn" href="#modal-5">Details</a>
+            <a class="btn primary" href="cart.html">Add to Cart</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="assets/images/download.jpeg" alt="USB-C Hub">
+          <h3>USB-C Hub</h3>
+          <p class="muted">Accessories</p>
+          <p class="price">$39</p>
+          <div class="actions">
+            <a class="btn" href="#modal-6">Details</a>
+            <a class="btn primary" href="cart.html">Add to Cart</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CSS-only modals for each product using :target -->
+    <div id="modal-1" class="modal" aria-hidden="true">
+      <div class="modal-content">
+        <a class="modal-close" href="#">×</a>
+        <img src="assets/images/Samsung20S2520Photograph20Chokkattu.webp" alt="Samsung S20">
+        <div class="modal-body">
+          <h3>Samsung S20</h3>
+          <p class="price">$449</p>
+          <p>Powerful phone with great camera and excellent performance.</p>
+          <a class="btn primary" href="cart.html">Add to Cart</a>
+        </div>
+      </div>
+    </div>
+
+    <div id="modal-2" class="modal" aria-hidden="true">
+      <div class="modal-content">
+        <a class="modal-close" href="#">×</a>
+        <img src="assets/images/images.jpeg" alt="Portable Speaker">
+        <div class="modal-body">
+          <h3>Portable Speaker</h3>
+          <p class="price">$129</p>
+          <p>Compact Bluetooth speaker for music on-the-go.</p>
+          <a class="btn primary" href="cart.html">Add to Cart</a>
+        </div>
+      </div>
+    </div>
+
+    <div id="modal-3" class="modal" aria-hidden="true">
+      <div class="modal-content">
+        <a class="modal-close" href="#">×</a>
+        <img src="assets/images/m4-macbook-air-15-11.webp" alt="MacBook Air (M4)">
+        <div class="modal-body">
+          <h3>MacBook Air (M4)</h3>
+          <p class="price">$1199</p>
+          <p>Lightweight ultrabook for work and play.</p>
+          <a class="btn primary" href="cart.html">Add to Cart</a>
+        </div>
+      </div>
+    </div>
+
+    <div id="modal-4" class="modal" aria-hidden="true">
+      <div class="modal-content">
+        <a class="modal-close" href="#">×</a>
+        <img src="assets/images/81pieXC63IL._AC_SL1500_.jpg" alt="Gaming Laptop Pro">
+        <div class="modal-body">
+          <h3>Gaming Laptop Pro</h3>
+          <p class="price">$1299</p>
+          <p>High performance laptop for gaming and content creation.</p>
+          <a class="btn primary" href="cart.html">Add to Cart</a>
+        </div>
+      </div>
+    </div>
+
+    <div id="modal-5" class="modal" aria-hidden="true">
+      <div class="modal-content">
+        <a class="modal-close" href="#">×</a>
+        <img src="assets/images/b2b-zone-wireless-2-es-business-headset-graphite-teams-version-with-receiver-image-1.webp" alt="Wireless Headset">
+        <div class="modal-body">
+          <h3>Wireless Headset</h3>
+          <p class="price">$79</p>
+          <p>Comfortable wireless headset with clear mic.</p>
+          <a class="btn primary" href="cart.html">Add to Cart</a>
+        </div>
+      </div>
+    </div>
+
+    <div id="modal-6" class="modal" aria-hidden="true">
+      <div class="modal-content">
+        <a class="modal-close" href="#">×</a>
+        <img src="assets/images/download.jpeg" alt="USB-C Hub">
+        <div class="modal-body">
+          <h3>USB-C Hub</h3>
+          <p class="price">$39</p>
+          <p>Multi-port USB-C hub for additional connectivity.</p>
+          <a class="btn primary" href="cart.html">Add to Cart</a>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 filmon elecronics</p>
+    </div>
+  </footer>
+</body>
+</html>
